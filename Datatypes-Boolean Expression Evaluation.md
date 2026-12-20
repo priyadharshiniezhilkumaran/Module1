@@ -28,6 +28,8 @@ print("d:",d)
 
 
 ## Output
-<img width="883" height="636" alt="image" src="https://github.com/user-attachments/assets/5ea6a91c-c870-4b21-8d8b-f136261c1a46" />
+<img width="881" height="737" alt="image" src="https://github.com/user-attachments/assets/91f65ee2-a349-4af0-b68d-ffa01a59e679" />
+
 
 ## Result
+The expressions evaluate to False, True, 2, and 9, respectively.
